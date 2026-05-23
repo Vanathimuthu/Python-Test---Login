@@ -1,0 +1,18 @@
+# Generated manually on 2026-05-23
+
+from django.db import migrations, models
+
+
+class Migration(migrations.Migration):
+
+    dependencies = [
+        ('testapp', '0001_initial'),
+    ]
+
+    operations = [
+        migrations.AlterField(
+            model_name='register',
+            name='email',
+            field=models.EmailField(max_length=254, unique=True),
+        ),
+    ]

@@ -1,0 +1,31 @@
+<h1>Login</h1>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <input type="email"
+           name="email"
+           placeholder="Enter Email">
+
+    <br><br>
+
+    <input type="password"
+           name="password"
+           placeholder="Enter Password">
+
+    <br><br>
+
+    <button type="submit">
+        Login
+    </button>
+
+</form>
+
+{{ error }}
+
+<br><br>
+
+<a href="/home/register/">
+    Register
+</a>
